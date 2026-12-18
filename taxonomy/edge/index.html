@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge (a connection between nodes) | The Shape of Things</title>
+<meta name="description" content="A definition. The sign, gain and delay consequences are standard dynamics applied to a loop, not a measurement. Not yet stated in a set paper, and the data file that lists the series&#x27; edges records sign only.">
+<meta property="og:title" content="Edge (a connection between nodes) | The Shape of Things">
+<meta property="og:description" content="A definition. The sign, gain and delay consequences are standard dynamics applied to a loop, not a measurement. Not yet stated in a set paper, and the data file that lists the series&#x27; edges records sign only.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Shape of Things">
+<meta property="og:url" content="https://ilana.alajo.org/taxonomy/edge/">
+<link rel="canonical" href="https://ilana.alajo.org/taxonomy/edge/">
+<meta property="og:image" content="https://ilana.alajo.org/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="A triangle split down the middle into a white half and a black half">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body class="lane-scientific">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="../../">The Shape of Things</a>
+    <nav class="nav" aria-label="Main">
+<a href="../../books">Books</a>
+<a href="../../schematic">Schematic</a>
+<a href="../../taxonomy" aria-current="page">Taxonomy</a>
+<a href="../../ledger">Ledger</a>
+<a href="../../papers">Papers</a>
+<a href="../../lane/metaphoric">Stories</a>
+<a href="../../about">About</a>
+<a href="../../search">Search</a>
+    </nav>
+  </div>
+  <div class="lanes-bar" aria-label="Lanes"><div class="lanes-in"><a class="lane-link lane-mimetic" href="../../lane/mimetic">Mimetic</a><a class="lane-link lane-metaphoric" href="../../lane/metaphoric">Metaphoric</a><a class="lane-link lane-scientific" href="../../lane/scientific">Scientific</a><a class="lane-link lane-metaphysical" href="../../lane/metaphysical">Metaphysical</a></div></div>
+</header>
+<main id="main">
+<div class="wrap entry"><p class="chips"><a class="chip lane-scientific" href="../../lane/scientific">Scientific</a> <a class="chip thread" href="../../thread/geometry">Geometry</a> <a class="chip" href="../../taxonomy">Taxonomy</a></p>
+<h1>Edge (a connection between nodes)</h1>
+<p class="status-line"><span class="badge s-definition" title="A term as the series defines it.">Definition</span> <span>A definition. The sign, gain and delay consequences are standard dynamics applied to a loop, not a measurement. Not yet stated in a set paper, and the data file that lists the series&#x27; edges records sign only.</span></p>
+<p class="canon">Source: Style sheet v23 §1.1 (added v23), with convention C17</p>
+<div class="prose"><h2 id="definition-canon">Definition (canon)</h2>
+
+<blockquote>
+  <p>The connection from one node to the next in a loop. <strong>A conduit: it decides nothing and holds no state of its own.</strong> Thresholds, saturation, the barrier and commitment sit at nodes. An edge carries what the upstream node emitted to the downstream node.</p>
+</blockquote>
+
+<p>An edge is described by three attributes: <strong>sign</strong> (+ or −), <strong>gain</strong> (how strongly it passes the upstream output) and <strong>delay</strong> (how long the transfer takes). At a chemical synapse there is a fourth, a <strong>failure rate</strong>: the chance an emission does not arrive. That is noise delivered to the receiving node, not a decision.</p>
+
+<h2 id="in-plain-words">In plain words</h2>
+
+<p>A node makes the choices. The edge between two nodes only carries the result across, with a sign, a strength and a lag. If a connection seems to remember, to have a threshold, or to commit, the thing doing that is a node that has not been drawn yet.</p>
+
+<h2 id="what-the-math-says-about-it">What the math says about it</h2>
+
+<ul>
+<li><strong>The loop is built from edges.</strong> Whether a loop can hold two states depends on the signs and gains around it: two states need a positive loop with enough gain. The first of the three bifurcation conditions is a statement about the edges of a loop taken together. The steep element in the second condition is a node.</li>
+<li><strong>Delay does not move the resting states.</strong> It acts through stability. A node with delayed negative feedback settles when the loop gain is 1 or less, whatever the delay. Above 1, it starts to oscillate once the delay passes arccos(−1/g) ÷ √(g²−1) node time constants, where g is the loop gain. This is textbook, and was checked numerically here.</li>
+<li><strong>The time terms stay with the nodes.</strong> The reference time (τ₀) and the relaxation time (t_rel) in the commitment floor belong to nodes. The barrier is not an edge property. An edge enters the timing only through the loop delay and the strain-rate override.</li>
+<li><strong>One assumption is now stated.</strong> Treating an edge as instantaneous requires its delay to be much shorter than the node's own time scale. Where that fails, the delay is carried explicitly.</li>
+</ul>
+
+<h2 id="it-is-not">It is not</h2>
+
+<ul>
+<li>A <a href="../../taxonomy/compartment-edge">compartment edge</a>. That is a boundary between two separate copies of a system's state, and it is always qualified. This entry is the plain connection.</li>
+<li>A driver. Controls are at nodes.</li>
+<li>A place to hide a missing node. An edge that holds state, shows hysteresis or commits is a node not yet drawn. A synapse with short-term plasticity may deserve its own node.</li>
+<li>A reason to draw a node for every delay. A plain delay, gain or sign is an attribute of an edge. A long delay is often a chain of intermediates, carried as one lumped attribute until they are resolved.</li>
+</ul>
+
+<h2 id="what-would-defeat-it">What would defeat it</h2>
+
+<ul>
+<li><em>Follows from the definition.</em> A connection shown to store a quantity or to commit independently of its upstream node, and still drawn as an edge.</li>
+<li><em>Open, not tested.</em> Until nodes are typed by measurement, an edge is described by sign, gain and delay and nothing more is claimed for it.</li>
+</ul>
+</div>
+
+
+</div>
+</main>
+<aside class="share-site" aria-label="Share this page"><div class="share-in"><span class="share-lab">Share this page</span> <a href="mailto:?subject=Edge%20%28a%20connection%20between%20nodes%29&amp;body=https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">Email</a> <a href="https://wa.me/?text=Edge%20%28a%20connection%20between%20nodes%29%20https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a> <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">Facebook</a> <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://bsky.app/intent/compose?text=Edge%20%28a%20connection%20between%20nodes%29%20https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">Bluesky</a> <a href="https://twitter.com/intent/tweet?text=Edge%20%28a%20connection%20between%20nodes%29&amp;url=https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F" target="_blank" rel="noopener noreferrer">X</a> <a href="https://www.reddit.com/submit?url=https%3A%2F%2Filana.alajo.org%2Ftaxonomy%2Fedge%2F&amp;title=Edge%20%28a%20connection%20between%20nodes%29" target="_blank" rel="noopener noreferrer">Reddit</a> <button type="button" class="linkbtn" data-copy-link data-js-inline>Copy link</button> <button type="button" class="linkbtn" data-share hidden>Share&hellip;</button> <span class="copied" aria-live="polite"></span></div></aside>
+<footer class="foot">
+  <p>The Shape of Things. Jeffrey Benjamin, open to contract (<a href="../../about">about</a>). Free to read; <a href="../../support">pay what you like for the reading time</a>. ORCID <a href="https://orcid.org/0009-0008-5226-4346">0009-0008-5226-4346</a>. Updated 2026-11-10.</p>
+  <p>Copyright (C) 2026 Jeffrey Benjamin. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified.</p>
+  <p>Not medical advice. This site is educational and does not promote drug use. It examines whether some plant materials belong in a nutrition category, not a drug category.</p>
+  <p>Preprints are not peer reviewed. Withdrawn claims stay visible: <a href="../../erratum">erratum of 2026-11-06</a>.</p>
+</footer>
+<a class="shingle" href="../../support" aria-label="Pay what you like for the reading time" title="Pay what you like for the reading time"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H15.6"/><path d="M7 3.5c-.9 1 .9 1.5 0 2.5M11 3.5c-.9 1 .9 1.5 0 2.5"/><path d="M10 15.6s-2-1.2-2-2.5a1.1 1.1 0 0 1 2-.5 1.1 1.1 0 0 1 2 .5c0 1.3-2 2.5-2 2.5z" fill="currentColor" stroke="none"/></svg></a>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

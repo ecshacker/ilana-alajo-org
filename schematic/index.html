@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schematic | The Shape of Things</title>
+<meta name="description" content="The committed-node architecture drawn as a circuit.">
+<meta property="og:title" content="Schematic | The Shape of Things">
+<meta property="og:description" content="The committed-node architecture drawn as a circuit.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Shape of Things">
+<meta property="og:url" content="https://ilana.alajo.org/schematic/">
+<link rel="canonical" href="https://ilana.alajo.org/schematic/">
+<meta property="og:image" content="https://ilana.alajo.org/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="A triangle split down the middle into a white half and a black half">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="lane-scientific">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="../">The Shape of Things</a>
+    <nav class="nav" aria-label="Main">
+<a href="../books">Books</a>
+<a href="../schematic" aria-current="page">Schematic</a>
+<a href="../taxonomy">Taxonomy</a>
+<a href="../ledger">Ledger</a>
+<a href="../papers">Papers</a>
+<a href="../lane/metaphoric">Stories</a>
+<a href="../about">About</a>
+<a href="../search">Search</a>
+    </nav>
+  </div>
+  <div class="lanes-bar" aria-label="Lanes"><div class="lanes-in"><a class="lane-link lane-mimetic" href="../lane/mimetic">Mimetic</a><a class="lane-link lane-metaphoric" href="../lane/metaphoric">Metaphoric</a><a class="lane-link lane-scientific" href="../lane/scientific">Scientific</a><a class="lane-link lane-metaphysical" href="../lane/metaphysical">Metaphysical</a></div></div>
+</header>
+<main id="main">
+<div class="wrap wide">
+<p class="chips"><a class="chip lane-scientific" href="../lane/scientific">Scientific</a> <a class="chip thread" href="../thread/geometry">Geometry</a></p>
+<h1>Schematic</h1>
+<p class="contract">The architecture drawn as a circuit. Every labelled part links to its definition. The drawing shows how the parts relate. It does not show that any real system is wired this way: that is what the <a href="../ledger">ledger</a> tracks.</p>
+<div class="schematic-wrap" role="group" aria-label="Schematic of the committed-node architecture"><p class="swipe" data-js-only>Swipe sideways to pan.</p><svg class="schematic" viewBox="0 0 1000 650" role="img" aria-labelledby="sch-t sch-d" xmlns="http://www.w3.org/2000/svg">
+<title id="sch-t">The committed-node architecture as a circuit</title>
+<desc id="sch-d">Three inputs converge at a junction and feed a committed node inside a membrane. The node's output forks into an adaptive branch and a collapse branch, which releases two lesions at once. A feedback loop with a saturating element returns from the output to the input. A drain removes species before the node. Two meters read the node: one for structure, one for events.</desc>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fill-ink"/></marker>
+<marker id="ahd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="fill-mute"/></marker>
+</defs>
+
+<!-- determinants -->
+<a href="../taxonomy/determinants"><text class="t mute" x="40" y="52">what arrives</text><text class="t lnk" x="40" y="74">species (rank 1)</text><text class="t lnk" x="40" y="94">at a dose (rank 2)</text></a>
+
+<!-- inputs -->
+<a href="../taxonomy/convergence"><text class="t" x="40" y="182">signalling</text><text class="t" x="40" y="292">mechanical</text><text class="t" x="40" y="402">load</text></a>
+<path class="w" d="M40 190 H300 V293"/>
+<path class="w" d="M40 300 H293"/>
+<path class="w" d="M40 410 H300 V307"/>
+<a href="../taxonomy/convergence"><circle class="dot" cx="300" cy="300" r="7"/><text class="t lnk" x="205" y="326" text-anchor="middle">convergence</text></a>
+
+<!-- clearance drain -->
+<circle class="dot" cx="325" cy="300" r="3.5"/>
+<path class="w" d="M325 300 V440"/>
+<path class="w" d="M307 440 H343 M314 449 H336 M321 458 H329"/>
+<a href="../taxonomy/clearance"><text class="t lnk" x="325" y="486" text-anchor="middle">clearance</text><text class="t sm mute" x="325" y="504" text-anchor="middle">the competing exit</text></a>
+
+<!-- main wire into node -->
+<path class="w" d="M307 300 H404" marker-end="url(#ah)"/>
+
+<!-- feedback loop -->
+<path class="w" d="M620 300 V110 H530"/>
+<path class="w" d="M450 110 H360 V293" marker-end="url(#ah)"/>
+<circle class="dot" cx="620" cy="300" r="3.5"/>
+<circle class="dot" cx="360" cy="300" r="3.5"/>
+<a href="../taxonomy/bifurcation-conditions">
+<rect class="part" x="450" y="92" width="80" height="36" rx="6"/>
+<path class="curve" d="M462 120 C476 120 480 100 490 100 S504 100 518 100"/>
+<text class="t lnk" x="490" y="76" text-anchor="middle">loop closure and a saturating element</text>
+</a>
+
+<!-- membrane -->
+<a href="../taxonomy/membrane-chain">
+<rect class="membrane" x="370" y="190" width="240" height="220" rx="14"/>
+<text class="t sm lnk" x="384" y="396">membrane (sets aperture)</text>
+</a>
+<path class="w" d="M450 470 V414" marker-end="url(#ah)"/>
+<a href="../taxonomy/membrane-chain"><text class="t lnk" x="414" y="492">membrane environment</text><text class="t sm mute" x="414" y="510">(rank 3) sets aperture</text></a>
+
+<!-- barrier -->
+<a href="../taxonomy/regime-floor"><text class="t sm lnk" x="378" y="176">barrier: ΔV &gt; D ln(t_rel/τ₀)</text></a>
+
+<!-- modifiers -->
+<path class="wd" d="M440 220 V246" marker-end="url(#ahd)"/>
+<path class="wd" d="M545 220 V246" marker-end="url(#ahd)"/>
+<a href="../taxonomy/determinants"><text class="t sm lnk" x="412" y="212">set-point tilt</text><text class="t sm lnk" x="508" y="212">delivery rate</text></a>
+
+<!-- node -->
+<a href="../taxonomy/committed-node">
+<rect class="node" x="410" y="250" width="160" height="100" rx="10"/>
+<path class="curve" d="M426 322 C458 322 468 274 498 274 S538 274 556 274"/>
+<text class="t b" x="490" y="342" text-anchor="middle">committed node</text>
+</a>
+
+<!-- output and fork -->
+<path class="w" d="M570 300 H675"/>
+<a href="../taxonomy/branch-decision">
+<circle class="dot" cx="680" cy="300" r="5"/>
+<path class="w" d="M680 300 L720 230 H800"/>
+<path class="w" d="M680 300 L720 370 H790"/>
+<text class="t b" x="810" y="228">adaptive branch</text>
+<text class="t sm mute" x="810" y="246">capacity enlarges</text>
+<text class="t b" x="700" y="428">collapse branch</text>
+<text class="t sm mute" x="700" y="446">load exceeds every exit</text>
+</a>
+<a href="../taxonomy/dual-expression">
+<path class="w" d="M790 370 L830 338 H890" marker-end="url(#ah)"/>
+<path class="w" d="M790 370 L830 402 H890" marker-end="url(#ah)"/>
+<text class="t sm lnk" x="898" y="342">lesion</text>
+<text class="t sm lnk" x="898" y="406">lesion</text>
+<text class="t sm lnk" x="898" y="470" text-anchor="end">one node, two lesions</text>
+</a>
+
+<!-- instrument -->
+<path class="wd" d="M640 524 V440 H560 V352" marker-end="url(#ahd)"/>
+<path class="wd" d="M800 524 V480 H660 V304" marker-end="url(#ahd)"/>
+<a href="../taxonomy/two-channel-instrument">
+<circle class="meter" cx="640" cy="548" r="24"/><path class="needle" d="M640 548 L654 534"/>
+<circle class="meter" cx="800" cy="548" r="24"/><path class="needle" d="M800 548 L786 534"/>
+<text class="t sm" x="640" y="596" text-anchor="middle">structural channel</text>
+<text class="t sm mute" x="640" y="613" text-anchor="middle">configuration, before events</text>
+<text class="t sm" x="800" y="596" text-anchor="middle">kinetic channel</text>
+<text class="t sm mute" x="800" y="613" text-anchor="middle">the event series</text>
+<text class="t lnk" x="720" y="640" text-anchor="middle">two-channel instrument</text>
+</a>
+
+<!-- key -->
+<path class="w" d="M40 566 H80"/><text class="t sm mute" x="90" y="570">flux</text>
+<path class="wd" d="M40 586 H80"/><text class="t sm mute" x="90" y="590">reading or tilt</text>
+<rect class="membrane" x="40" y="602" width="40" height="14" rx="4"/><text class="t sm mute" x="90" y="614">membrane</text>
+</svg>
+</div>
+<div class="wrap tight">
+<h2>Applications of the architecture</h2>
+<ul class="list"><li><a href="../schematic/glucose-control">Glucose control, drawn as two circuit boards</a> <span class="sum">A liver board and a skeletal muscle board joined by a blood corridor: where fructose, glucose and fat enter, where the committed nodes sit, and where the loop legs the paper names are left open.</span></li><li><a href="../schematic/legibility">Cooperative institutions and the gate, drawn as two circuit boards</a> <span class="sum">A unit board and an instrument board: how legibility at ingestion partitions a stressor into an adaptive or a collapse branch, and how the two channels are read against each other. Nothing here has had an empirical test.</span></li><li><a href="../schematic/neurog3-hes1">Notch–Hes1 lateral inhibition at Neurog3, drawn as a pair of circuit boards</a> (draft) <span class="sum">Two neighbouring pancreatic progenitors drawn as identical boards, the Dll1 to Notch contact between them, and the four loops the pair closes. Two are confirmed from text and two rest on a model edge.</span></li></ul>
+<h2>Three node types</h2>
+<table class="types"><thead><tr><th>Node type</th><th>Fails by</th><th>Instead, if the loop fails</th></tr></thead><tbody>
+<tr><td><a href="../taxonomy/sensor-node">Sensor node</a></td><td><a href="../taxonomy/fold">Fold</a>: relaxation slows, the node pivots to a new state.</td><td>Queue (<a href="../taxonomy/queue">see queue</a>), when loop closure or steepness fails.</td></tr>
+<tr><td><a href="../taxonomy/mechanical-node">Mechanical node</a></td><td><a href="../taxonomy/hinge">Hinge</a>: it holds to a limit, then fractures. Relaxation stays flat.</td><td>Needs no loop at all.</td></tr>
+<tr><td><a href="../taxonomy/dual-node">Dual node</a></td><td>Either, tuned by the aperture of its membrane.</td><td>The calibration case.</td></tr>
+</tbody></table>
+<p class="smallnote">After the <a href="../erratum">erratum</a>, typing rests on the structural channel, not on the shape of the precursor events.</p>
+<h2>The parts, as a list</h2>
+<ul class="list"><li><a href="../taxonomy/convergence">Convergence</a> <span class="sum">Several inputs integrated at one node.</span></li><li><a href="../taxonomy/committed-node">Committed node</a> <span class="sum">The rate-limiting, effectively irreversible step.</span></li><li><a href="../taxonomy/bifurcation-conditions">Loop, saturation and barrier</a> <span class="sum">Three conditions for a real either-or.</span></li><li><a href="../taxonomy/regime-floor">Barrier against noise</a> <span class="sum">Below it, the two states wash out.</span></li><li><a href="../taxonomy/membrane-chain">Membrane, aperture, steepness</a> <span class="sum">How the surroundings set the node&#x27;s geometry.</span></li><li><a href="../taxonomy/determinants">Determinants</a> <span class="sum">Species, dose, membrane environment, and two modifiers.</span></li><li><a href="../taxonomy/branch-decision">Adaptive and collapse branches</a> <span class="sum">What the node does under load.</span></li><li><a href="../taxonomy/dual-expression">Dual expression of collapse</a> <span class="sum">One failure at a junction, two lesions.</span></li><li><a href="../taxonomy/clearance">Clearance</a> <span class="sum">The competing exit against which throughput is read.</span></li><li><a href="../taxonomy/two-channel-instrument">Two-channel instrument</a> <span class="sum">Structure read first, events second.</span></li></ul>
+</div></div>
+</main>
+<aside class="share-site" aria-label="Share this page"><div class="share-in"><span class="share-lab">Share this page</span> <a href="mailto:?subject=Schematic&amp;body=https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">Email</a> <a href="https://wa.me/?text=Schematic%20https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a> <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">Facebook</a> <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://bsky.app/intent/compose?text=Schematic%20https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">Bluesky</a> <a href="https://twitter.com/intent/tweet?text=Schematic&amp;url=https%3A%2F%2Filana.alajo.org%2Fschematic%2F" target="_blank" rel="noopener noreferrer">X</a> <a href="https://www.reddit.com/submit?url=https%3A%2F%2Filana.alajo.org%2Fschematic%2F&amp;title=Schematic" target="_blank" rel="noopener noreferrer">Reddit</a> <button type="button" class="linkbtn" data-copy-link data-js-inline>Copy link</button> <button type="button" class="linkbtn" data-share hidden>Share&hellip;</button> <span class="copied" aria-live="polite"></span></div></aside>
+<footer class="foot">
+  <p>The Shape of Things. Jeffrey Benjamin, open to contract (<a href="../about">about</a>). Free to read; <a href="../support">pay what you like for the reading time</a>. ORCID <a href="https://orcid.org/0009-0008-5226-4346">0009-0008-5226-4346</a>. Updated 2026-11-10.</p>
+  <p>Copyright (C) 2026 Jeffrey Benjamin. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> unless otherwise specified.</p>
+  <p>Not medical advice. This site is educational and does not promote drug use. It examines whether some plant materials belong in a nutrition category, not a drug category.</p>
+  <p>Preprints are not peer reviewed. Withdrawn claims stay visible: <a href="../erratum">erratum of 2026-11-06</a>.</p>
+</footer>
+<a class="shingle" href="../support" aria-label="Pay what you like for the reading time" title="Pay what you like for the reading time"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H15.6"/><path d="M7 3.5c-.9 1 .9 1.5 0 2.5M11 3.5c-.9 1 .9 1.5 0 2.5"/><path d="M10 15.6s-2-1.2-2-2.5a1.1 1.1 0 0 1 2-.5 1.1 1.1 0 0 1 2 .5c0 1.3-2 2.5-2 2.5z" fill="currentColor" stroke="none"/></svg></a>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
